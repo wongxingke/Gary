@@ -1,0 +1,65 @@
+# IPTV_EU.yaml - 必须通过欧洲大陆 IP 访问的 IPTV 网络资源
+# 生成时间: 2026-12-09
+# 验证方法: 多地区出口 HTTP/HTTPS 实测 + iptv-org/iptv Geo-blocked 标记 + 官方地域声明
+# 规则类型: DOMAIN (精确主机名)，避免共享 CDN 过度匹配
+payload:
+# Service: IPTV | Country: DE | Channel: OK4 (720p)
+# Evidence: DE/FR 出口返回可播放清单，US/GB 返回地域拒绝
+  - DOMAIN,s.ok54.de
+# Service: IPTV | Country: PL | Channel: Polsat News (1080p)
+# Evidence: DE/FR 出口返回可播放清单，US/GB 返回地域拒绝
+  - DOMAIN,cdn-s-lb2.pluscdn.pl
+# Service: IPTV | Country: PL | Channel: Polsat (1080p)
+# Evidence: DE/FR 出口返回可播放清单，US/GB 返回地域拒绝
+  - DOMAIN,cdn-s-playnow-live.pluscdn.pl
+# Service: IPTV | Country: DE,FR | Channel: ARTE (720p)
+# Evidence: DE/FR 出口返回可播放清单，US/GB 返回地域拒绝
+  - DOMAIN,artesimulcast.akamaized.net
+# Service: IPTV | Country: PL | Channel: Polsat News Polityka (1080p)
+# Evidence: DE/FR 出口返回可播放清单，US/GB 返回地域拒绝
+  - DOMAIN,lb2-e3-20.pluscdn.pl
+# Service: IPTV | Country: PL | Channel: Mango (1080p)
+# Evidence: DE/FR 出口返回可播放清单，US/GB 返回地域拒绝
+  - DOMAIN,lb2.pluscdn.pl
+# Service: IPTV | Country: DE | Channel: MDR Fernsehen Sachsen-Anhalt (1080p)
+# Evidence: DE/FR 出口返回可播放清单，US/GB 返回地域拒绝
+  - DOMAIN,mdrtvsahls.akamaized.net
+# Service: IPTV | Country: DE | Channel: MDR Fernsehen Sachsen (1080p)
+# Evidence: DE/FR 出口返回可播放清单，US/GB 返回地域拒绝
+  - DOMAIN,mdrtvsnhls.akamaized.net
+# Service: IPTV | Country: DE | Channel: MDR Fernsehen Thüringen (1080p)
+# Evidence: DE/FR 出口返回可播放清单，US/GB 返回地域拒绝
+  - DOMAIN,mdrtvthhls.akamaized.net
+# Service: IPTV | Country: DE | Channel: RBB Berlin (1080p)
+# Evidence: DE/FR 出口返回可播放清单，US/GB 返回地域拒绝
+  - DOMAIN,rbb-hls-berlin.akamaized.net
+# Service: IPTV | Country: DE | Channel: RBB Brandenburg (1080p)
+# Evidence: DE/FR 出口返回可播放清单，US/GB 返回地域拒绝
+  - DOMAIN,rbb-hls-brandenburg.akamaized.net
+# Service: IPTV | Country: DE | Channel: Radio Bremen Fernsehen (1080p)
+# Evidence: DE/FR 出口返回可播放清单，US/GB 返回地域拒绝
+  - DOMAIN,rbhlslive.akamaized.net
+# Service: IPTV | Country: DE | Channel: Unserding (720p)
+# Evidence: DE/FR 出口返回可播放清单，US/GB 返回地域拒绝
+  - DOMAIN,srde.akamaized.net
+# Service: IPTV | Country: DE | Channel: SWR Fernsehen Baden-Württemberg (720p)
+# Evidence: DE/FR 出口返回可播放清单，US/GB 返回地域拒绝
+  - DOMAIN,swrbwd-hls.akamaized.net
+# Service: IPTV | Country: DE | Channel: SWR Fernsehen Rheinland-Pfalz (720p)
+# Evidence: DE/FR 出口返回可播放清单，US/GB 返回地域拒绝
+  - DOMAIN,swrrpd-hls.akamaized.net
+# Service: IPTV | Country: DE | Channel: ZDF (720p)
+# Evidence: DE/FR 出口返回可播放清单，US/GB 返回地域拒绝
+  - DOMAIN,zdf-hls-15.akamaized.net
+# Service: IPTV | Country: DE | Channel: ZDFneo (720p)
+# Evidence: DE/FR 出口返回可播放清单，US/GB 返回地域拒绝
+  - DOMAIN,zdf-hls-16.akamaized.net
+# Service: IPTV | Country: DE | Channel: ZDFinfo (720p)
+# Evidence: DE/FR 出口返回可播放清单，US/GB 返回地域拒绝
+  - DOMAIN,zdf-hls-17.akamaized.net
+# Service: IPTV | Country: DE | Channel: 3sat (720p)
+# Evidence: DE/FR 出口返回可播放清单，US/GB 返回地域拒绝
+  - DOMAIN,zdf-hls-18.akamaized.net
+# Service: IPTV | Country: DE | Channel: Phoenix (720p)
+# Evidence: DE/FR 出口返回可播放清单，US/GB 返回地域拒绝
+  - DOMAIN,zdf-hls-19.akamaized.net
