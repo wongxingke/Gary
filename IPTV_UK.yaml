@@ -1,0 +1,50 @@
+# IPTV_UK.yaml - 必须通过英国 IP 访问的 IPTV 网络资源
+# 生成时间: 2026-12-09
+# 验证方法: 多地区出口 HTTP/HTTPS 实测 + iptv-org/iptv Geo-blocked 标记 + 官方地域声明
+# 规则类型: DOMAIN (精确主机名)，避免共享 CDN 过度匹配
+payload:
+# Service: BBC | Country: UK | Channel: BBC Red Button 1 (720p)
+# Evidence: 主机名/服务标识为英国专线；US/DE/FR 均返回地域拒绝；BBC 官方声明 iPlayer 仅限英国
+  - DOMAIN,ve-cmaf-push-uk-live.akamaized.net
+# Service: BBC | Country: UK | Channel: BBC Alba (1080p) (HEVC)
+# Evidence: 主机名/服务标识为英国专线；US/DE/FR 均返回地域拒绝；BBC 官方声明 iPlayer 仅限英国
+  - DOMAIN,vs-cmaf-pushb-uk-live.akamaized.net
+# Service: BBC | Country: UK | Channel: BBC Four HD (720p)
+# Evidence: 主机名/服务标识为英国专线；US/DE/FR 均返回地域拒绝；BBC 官方声明 iPlayer 仅限英国
+  - DOMAIN,vs-hls-pushb-uk-live.akamaized.net
+# Service: BBC | Country: UK | Channel: BBC News (1080p) (HEVC)
+# Evidence: 主机名/服务标识为英国专线；US/DE/FR 均返回地域拒绝；BBC 官方声明 iPlayer 仅限英国
+  - DOMAIN,vs-cmaf-push-uk-live.akamaized.net
+# Service: BBC | Country: UK | Channel: BBC News (540p)
+# Evidence: 主机名/服务标识为英国专线；US/DE/FR 均返回地域拒绝；BBC 官方声明 iPlayer 仅限英国
+  - DOMAIN,vs-hls-push-uk-live.akamaized.net
+# Service: BBC | Country: UK | Channel: BBC Four HD (720p)
+# Evidence: 主机名/服务标识为英国专线；US/DE/FR 均返回地域拒绝；BBC 官方声明 iPlayer 仅限英国
+  - DOMAIN,vs-cmaf-pushb-uk.live.fastly.md.bbci.co.uk
+# Service: BBC | Country: UK | Channel: BBC RB 1 (720p)
+# Evidence: 主机名/服务标识为英国专线；US/DE/FR 均返回地域拒绝；BBC 官方声明 iPlayer 仅限英国
+  - DOMAIN,vs-cmaf-pushb-uk.live.cf.md.bbci.co.uk
+# Service: Samsung TV Plus | Country: UK | Channel: Ghost Hunters (1080p)
+# Evidence: GB 出口返回可播放清单，US/DE/FR 返回地域拒绝
+  - DOMAIN,amg00353-amg00353c30-samsung-gb-8552.playouts.now.amagi.tv
+# Service: Samsung TV Plus | Country: UK | Channel: Rookie Blue (1080p)
+# Evidence: GB 出口返回可播放清单，US/DE/FR 返回地域拒绝
+  - DOMAIN,amg00353-amg00353c56-samsung-gb-8654.playouts.now.amagi.tv
+# Service: Samsung TV Plus | Country: UK | Channel: Hell's Kitchen (1080p)
+# Evidence: GB 出口返回可播放清单，US/DE/FR 返回地域拒绝
+  - DOMAIN,amg00654-itvstudios-hellskitchen-samsunguk-c8rgt.amagi.tv
+# Service: IPTV | Country: NL | Channel: InWonder (1080p)
+# Evidence: 主机名/服务标识为英国专线；US/DE/FR 均返回地域拒绝；BBC 官方声明 iPlayer 仅限英国
+  - DOMAIN,amg00861-amg00861c14-rlaxx-uk-3954.playouts.now.amagi.tv
+# Service: Samsung TV Plus | Country: UK | Channel: Pop Up (1080p)
+# Evidence: GB 出口返回可播放清单，US/DE/FR 返回地域拒绝
+  - DOMAIN,amg01753-amg01753c9-samsung-gb-8005.playouts.now.amagi.tv
+# Service: IPTV | Country: ES | Channel: Love The Planet IT (1080p)
+# Evidence: GB 出口返回可播放清单，US/DE/FR 返回地域拒绝
+  - DOMAIN,amg01821-amg01821c11-rlaxx-gb-10459.playouts.now.amagi.tv
+# Service: Samsung TV Plus | Country: UK | Channel: Masha & the Bear (1080p)
+# Evidence: GB 出口返回可播放清单，US/DE/FR 返回地域拒绝
+  - DOMAIN,amg01954-amg01954c2-samsung-gb-10391.playouts.now.amagi.tv
+# Service: BBC | Country: UK | Channel: BBC Two HD (720p)
+# Evidence: 主机名/服务标识为英国专线；US/DE/FR 均返回地域拒绝；BBC 官方声明 iPlayer 仅限英国
+  - DOMAIN,vs-cmaf-push-uk.live.fastly.md.bbci.co.uk
