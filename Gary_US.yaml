@@ -88,8 +88,6 @@ payload:
   - DOMAIN-SUFFIX,bp-livewxtytx.bestv.cn
   - DOMAIN-SUFFIX,c.mjh.nz
   - DOMAIN-SUFFIX,cdi.ofiii.com
-  - DOMAIN-SUFFIX,cdn.pegasus.funkechannels.de
-  - DOMAIN-SUFFIX,cdn.qd.je
   - DOMAIN-SUFFIX,cdn11.163189.xyz
   - DOMAIN-SUFFIX,cdn12.178.indevs.in
   - DOMAIN-SUFFIX,cdn15.163189.xyz
@@ -214,13 +212,11 @@ payload:
   - DOMAIN-SUFFIX,lb59.1xtr.icu
   - DOMAIN-SUFFIX,lgcp-xumoent-nbcnn-2b7eb.fast.nbcuni.com
   - DOMAIN-SUFFIX,lidqvlau.lunexas.top
-  - DOMAIN-SUFFIX,line.dndnscloud.ru
   - DOMAIN-SUFFIX,linear-1071.frequency.stream
   - DOMAIN-SUFFIX,linear-1217.frequency.stream
   - DOMAIN-SUFFIX,linear-796.frequency.stream
   - DOMAIN-SUFFIX,linear.vevo.com
   - DOMAIN-SUFFIX,live-content-cf.xumo.com
-  - DOMAIN-SUFFIX,live-uk.s4c-cdn.co.uk
   - DOMAIN-SUFFIX,live.livx
   - DOMAIN-SUFFIX,live20.bozztv.com
   - DOMAIN-SUFFIX,live5.tdm.com.mo
@@ -274,7 +270,6 @@ payload:
   - DOMAIN-SUFFIX,play-sh-qudao.quklive.com
   - DOMAIN-SUFFIX,play-sh13.quklive
   - DOMAIN-SUFFIX,play-sh13.quklive.com
-  - DOMAIN-SUFFIX,playout.pegasus.funkechannels.de
   - DOMAIN-SUFFIX,poolc6cg1ead.airspace-cdn.cbsivideo.com
   - DOMAIN-SUFFIX,primestreams.tv
   - DOMAIN-SUFFIX,public.accessibility.describes
@@ -312,7 +307,6 @@ payload:
   - DOMAIN-SUFFIX,turnerlive.akamaized.net
   - DOMAIN-SUFFIX,turnerlive.warnermediacdn.com
   - DOMAIN-SUFFIX,tv-cdn-tx.bestv.cn
-  - DOMAIN-SUFFIX,tv-trtworld.medya.trt.com.tr
   - DOMAIN-SUFFIX,tv14s.xyz
   - DOMAIN-SUFFIX,tvsen6.aynaott.com
   - DOMAIN-SUFFIX,twcprod-live.twc-tv.com
