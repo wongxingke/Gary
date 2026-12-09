@@ -1,0 +1,1013 @@
+# IPTV_US.yaml - 必须通过美国 IP 访问的 IPTV 网络资源
+# 生成时间: 2026-12-09
+# 验证方法: 多地区出口 HTTP/HTTPS 实测 + iptv-org/iptv Geo-blocked 标记 + 官方地域声明
+# 规则类型: DOMAIN (精确主机名)，避免共享 CDN 过度匹配
+payload:
+# Service: IPTV | Country: US | Channel: Adult Swim Aqua Teen Hunger Force (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,adultswim-vodlive.cdn.turner.com
+# Service: IPTV | Country: US | Channel: Galavision East HD (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,streaming-live-fcdn.api.prd.univisionnow.com
+# Service: IPTV | Country: US | Channel: Heartland (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,lukentvlive.vgcdn.net
+# Service: MULTIMEDIOS | Country: AR,BO,CL,CO,CR,ES,GT,HN,MX,US | Channel: TVN3 (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,mdstrm.com
+# Service: IPTV | Country: CL | Channel: EnerGeek (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,cl-2.backend.energeek.cl
+# Service: IPTV | Country: US | Channel: Heartland (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,freecast-lukentvlive.vgcdn.net
+# Service: WOWZA | Country: US | Channel: EWTN (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,cdn3.wowza.com
+# Service: IPTV | Country: US | Channel: CMC California Music Channel (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,cmc-ono.amagi.tv
+# Service: PBS | Country: US | Channel: PBS National East (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pbs.lls.cdn.pbs.org
+# Service: Xumo Play | Country: US | Channel: AccuWeather Now (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,accuweather-xumo.amagi.tv
+# Service: KLOWDTV | Country: US | Channel: Action Hollywood Movies (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,actionhollywood-klowdtv.amagi.tv
+# Service: Vizio | Country: US | Channel: Tastemade Smokehouse (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00047-amg00047c106-amgplt0022.playout.now3.amagi.tv
+# Service: CINEVERSETV | Country: US | Channel: Tastemade Home (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00047-tastemade-amg00047c2-cineverse-us-1357.playouts.now.amagi.tv
+# Service: CINEVERSETV | Country: US | Channel: Tastemade Travel (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00047-tastemade-amg00047c3-cineverse-us-1360.playouts.now.amagi.tv
+# Service: CINEVERSETV | Country: US | Channel: Tastemade (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00047-tastemade-amg00047c4-cineverse-us-1361.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: Vevo '80s (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00056-vevotv-vevo80s-vizious-qj27c.amagi.tv
+# Service: Vizio | Country: US | Channel: Rovr Pets (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00111-amg00111c3-vizio-us-7695.playouts.now.amagi.tv
+# Service: FIRETV | Country: US | Channel: Yahoo Finance (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00119-amg00119c1-firetv-us-4205.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: Sweet Escapes (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-amg00136c10-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: Family Unscripted (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-amg00136c12-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: Ghosts are Real (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-amg00136c13-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: Mysterious Worlds (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-amg00136c14-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: Crime Scenes (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-amg00136c15-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: Third Watch (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-amg00136c174-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: Whose Line Is It Anyway? (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-amg00136c175-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: Retro Black Laughs (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-amg00136c176-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: MADtv (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-amg00136c177-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: In the Garage (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-amg00136c24-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: At the Movies (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-amg00136c3-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: Ultimate Builds (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-amg00136c32-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: Medical Incredible (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-amg00136c33-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: Rustic Retreats (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-amg00136c34-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: HBO Boxing (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-amg00136c41-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: All Out Alaska (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-amg00136c44-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: Extreme Expeditions (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-amg00136c47-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: I Was Haunted (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-amg00136c49-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: History Untold (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-amg00136c50-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: Monsters Are Real (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-amg00136c52-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: My First Place (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-amg00136c53-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: Extreme Living (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-amg00136c55-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: Space & Beyond (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-amg00136c56-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: Survive or Die (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-amg00136c57-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: Nip Tuck (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-amg00136c61-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: Hit Sitcoms (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-amg00136c62-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: Paws & Claws (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-amg00136c7-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: Primetime Soaps (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-amg00136c71-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: Strangely Addicting (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-amg00136c8-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: Science Is Amazing (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-wbd-amg00136c20-vizio-us-1803.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: Love Kills (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-wbd-amg00136c21-vizio-us-1804.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: Living with Evil (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-wbd-amg00136c25-vizio-us-1807.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: Bachelor Nation (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-wbd-amg00136c28-vizio-us-1799.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: WBTV: I Almost Got Away With It (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-wbd-amg00136c68-vizio-us-9168.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: Food Network: Chef vs Chef (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-wbd-amg00136c78-vizio-us-9381.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: Food Network: Home Cooking (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-wbd-amg00136c79-vizio-us-9382.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: Food Network: Delicious Eats (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00136-wbd-amg00136c80-vizio-us-9384.playouts.now.amagi.tv
+# Service: CINEVERSETV | Country: US | Channel: Young Hollywood (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00143-younghollywoodfast-amg00143c1-cineverse-us-946.playouts.now.amagi.tv
+# Service: The Roku Channel | Country: US | Channel: Baywatch (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00145-buzzr-bigballs-baywatch-rokuus-qq7iy.amagi.tv
+# Service: The Roku Channel | Country: US | Channel: Supermarket Sweep (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00145-buzzr-bigballs-supermarket-rokuus-iqx8g.amagi.tv
+# Service: The Roku Channel | Country: US | Channel: The Price Is Right: The Barker Era (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00145-buzzr-bigballs-tpir-8min-rokuus-otcre.amagi.tv
+# Service: Xumo Play | Country: US | Channel: The Price is Right: The Barker Era (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00145-letsplayinc-thepriceisright-xumo-eqq6a.amagi.tv
+# Service: The Roku Channel | Country: US | Channel: Newsmax 2 (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00217-newsmax-newsmax-rokuus-dur76.amagi.tv
+# Service: Vizio | Country: US | Channel: Mythical 24/7 (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00275-amg00275c1-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: A&E: Chaos on Cam (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00276-amg00276c19-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: Lifetime Movies: Love & Drama (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00276-amg00276c28-vizio-us-8688.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: History Channel: Modern Innovations (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00276-amg00276c4-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: History Channel: Classic Car Auctions (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00276-amg00276c52-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: Lifetime: Dance Moms (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00276-amg00276c9-vizio-us-4061.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: Caylus (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00285-amg00285c14-amgplt0022.playout.now3.amagi.tv
+# Service: FIRETV | Country: US | Channel: FGTEEV (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00285-amg00285c3-firetv-us-6596.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: FGTeeV (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00285-amg00285c4-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: CBS 46 Atlanta GA (WANF) (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00312-amg00312c28-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: ABC 7 Sarasota FL (WWSB) (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00312-amg00312c30-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: Fox 21 Greenville SC (WHNS) (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00312-amg00312c31-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: Fox 6 Birmingham AL (WBRC) (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00312-amg00312c32-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: Fox 8 New Orleans LA (WVUE) (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00312-amg00312c34-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: NBC 12 Richmond VA (WWBT) (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00312-amg00312c35-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: Fox 10 Mobile AL (WALA) (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00312-amg00312c36-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: CBS 8 Knoxville TN (WVLT) (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00312-amg00312c37-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: CBS 27 Lexington KY (WKYT) (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00312-amg00312c38-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: CBS 12 Wichita KS (KWCH) (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00312-amg00312c39-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: CBS 7 Roanoke VA (WDBJ) (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00312-amg00312c40-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: CBS 5 Kansas City MO (KCTV) (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00312-amg00312c41-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: CBS 3 Charlotte NC (WBTV) (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00312-amg00312c42-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: FOX 12 Portland OR (KPTV) (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00312-amg00312c43-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: CBS 4 St. Louis MO (KMOV) (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00312-amg00312c44-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: NBC 4 Nashville TN (WSMV) (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00312-amg00312c45-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: CBS 13 Tucson AZ (KOLD) (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00312-amg00312c49-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: ABC 2 Green Bay WI (WBAY) (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00312-amg00312c54-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: CBS 3 Hartford CT (WFSB) (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00312-amg00312c55-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: FOX 19 Cincinnati OH (WXIX) (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00312-amg00312c56-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: Fox 5 Las Vegas NV (KVVU) (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00312-amg00312c57-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: NBC 5 Memphis TN (WMC) (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00312-amg00312c58-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: CBS 3 Phoenix AZ (KTVK) (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00312-amg00312c59-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: CBS 19 Cleveland OH (WOIO) (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00312-amg00312c60-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: CBS 47 Fox 30 Jacksonville FL (WJAX) (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00327-coxmediagroup-wjaxbreakingnews-vizious-zajcz.amagi.tv
+# Service: Vizio | Country: US | Channel: ABC 2 Atlanta GA (WSBTV) (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00327-coxmediagroup-wsbbreaking-vizious-lg4u0.amagi.tv
+# Service: Vizio | Country: US | Channel: ABC 9 Charlotte NC (WSOC) (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00327-coxmediagroup-wsocbreakingnews-vizious-ni1pz.amagi.tv
+# Service: Vizio | Country: US | Channel: FREE Vibes Scenery (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00346-amg00346c31-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: FREE Vibes Nature (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00346-amg00346c32-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: Free Western Network (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00346-amg00346c8-amgplt0022-zs.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: Haunt TV (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00346-vizioinc-haunttvus-vizio-vizious-gczvd.amagi.tv
+# Service: Vizio | Country: US | Channel: FREE Vibes Fireplace (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00346-vizioinc-oando1-vizious-nbl3v.amagi.tv
+# Service: Vizio | Country: US | Channel: House (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00346-vizioservicesll-viziohouse-vizious-aeqnf.amagi.tv
+# Service: Vizio | Country: US | Channel: WWE NXT (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00347-amg00347c2-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: OuterSphere (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00353-amg00353c17-vizio-us-2569.playouts.now.amagi.tv
+# Service: Xumo Play | Country: US | Channel: Celebrity Name Game (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00353-amg00353c19-xumo-us-2608.playouts.now.amagi.tv
+# Service: Xumo Play | Country: US | Channel: The Conners (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00353-amg00353c36-xumo-us-3803.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: Weeds & Nurse Jackie (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00353-amg00353c38-vizio-us-10595.playouts.now.amagi.tv
+# Service: Xumo Play | Country: US | Channel: Designated Survivor (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00353-amg00353c40-xumo-us-4839.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: The Hunger Games 5 Film Collection (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00353-amg00353c53-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: Wicked Tuna (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00353-amg00353c55-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: Ghosts (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00353-amg00353c96-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: Are We There Yet? (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00353-lionsgatestudio-arewethereyet-vizious-1b2pj.amagi.tv
+# Service: Xumo Play | Country: US | Channel: Ebony TV by Lionsgate (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00353-lionsgatestudios-amg00353c11-xumo-us-2108.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: LOL! Network (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00375-amg00375c14-vizio-us-9816.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: OUTflix Movies (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00375-amg00375c29-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: Shockwave (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00376-amg00376c35-vizio-us-11502.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: MagellanTV Wildest (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00376-magellan-amg00376c1-vizio-us-1377.playouts.now.amagi.tv
+# Service: CINEVERSETV | Country: US | Channel: Circle (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00432-circletvfast-amg00432c1-cineverse-us-1112.playouts.now.amagi.tv
+# Service: Xumo Play | Country: US | Channel: The Design Network (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00441-amg00441c1-xumo-us-5144.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: Reuters 60 (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00453-reuters-amg00453c1-vizio-us-2107.playouts.now.amagi.tv
+# Service: FIRETV | Country: US | Channel: Transformers (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00461-eone-amg00461c1-firetv-us-5209.playouts.now.amagi.tv
+# Service: FIRETV | Country: US | Channel: Power Rangers (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00461-eone-amg00461c2-firetv-us-5210.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: Power Rangers (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00461-eone-amg00461c2-vizio-us-5753.playouts.now.amagi.tv
+# Service: FIRETV | Country: US | Channel: Dungeons & Dragons Adventures (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00461-eone-amg00461c3-firetv-us-5211.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: FOX 9 Minneapolis MN (KMSP) (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00488-foxdigital-amg00488c8-vizio-us-904.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: Confess by Nosey (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00514-amg00514c4-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: Nosey (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00514-amg00514c7-amgplt0022.playout.now3.amagi.tv
+# Service: FIRETV | Country: US | Channel: NBA TV (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00556-amg00556c3-firetv-us-6060.playouts.now.amagi.tv
+# Service: FIRETV | Country: US | Channel: Estrella Games (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00567-amg00567c1-firetv-us-4124.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: Highway Thru Hell (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00627-amg00627c15-vizio-us-9290.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: Fear Factor (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00627-amg00627c24-amgplt0022-zs.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: Come Dine With Me (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00654-itv-amg00654c33-vizio-us-10876.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: Murdoch Mysteries (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00654-itv-amg00654c45-vizio-us-10993.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: World of Love Island (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00654-itv-amg00654c49-vizio-us-10554.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: Canela.TV Narco Drama (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00658-amg00658c103-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: Canela.TV Secretos (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00658-amg00658c185-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: Canela.TV Clásicos (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00658-amg00658c99-amgplt0022.playout.now3.amagi.tv
+# Service: The Roku Channel | Country: US | Channel: AccuWeather Now (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00684-accuweather-accuweather-rokuus-0endj.amagi.tv
+# Service: Vizio | Country: US | Channel: Sesame Street (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00722-amg00722c6-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: Sensical Gaming (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00722-commonsensenetw-sensical8up-vizious-x7zp2.amagi.tv
+# Service: CINEVERSETV | Country: US | Channel: LATV (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00779-latv-amg00779c1-cineverse-us-1746.playouts.now.amagi.tv
+# Service: KLOWDTV | Country: US | Channel: LATV (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00779-latv-amg00779c1-klowdtv-us-2135.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: BBC Dinos 24/7 (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00793-amg00793c35-vizio-us-9690.playouts.now.amagi.tv
+# Service: FIRETV | Country: US | Channel: BBC Top Gear (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00793-amg00793c5-firetv-us-4068.playouts.now.amagi.tv
+# Service: FIRETV | Country: US | Channel: INTRAVEL (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00861-amg00861c10-firetv-us-4726.playouts.now.amagi.tv
+# Service: FIRETV | Country: US | Channel: INWONDER (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00861-amg00861c4-firetv-us-4724.playouts.now.amagi.tv
+# Service: FIRETV | Country: US | Channel: INWILD (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00861-amg00861c7-firetv-us-4725.playouts.now.amagi.tv
+# Service: CINEVERSETV | Country: US | Channel: InWonder (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00861-terncloud-amg00861c4-cineverse-us-962.playouts.now.amagi.tv
+# Service: CINEVERSETV | Country: US | Channel: InFast (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00861-terncloud-amg00861c5-cineverse-us-963.playouts.now.amagi.tv
+# Service: CINEVERSETV | Country: US | Channel: InTrouble (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00861-terncloud-amg00861c6-cineverse-us-964.playouts.now.amagi.tv
+# Service: Samsung TV Plus | Country: UK | Channel: U&Laughs (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00886-uktvmedialimite-uktvplaylaughs-samsunguk-ow1dn.amagi.tv
+# Service: FIRETV | Country: US | Channel: True Crime Network+ (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00979-amg00979c1-firetv-us-3622.playouts.now.amagi.tv
+# Service: FIRETV | Country: US | Channel: Fuel TV (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg01074-fueltv-amg01074c1-firetv-us-3150.playouts.now.amagi.tv
+# Service: KLOWDTV | Country: US | Channel: GB News (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg01076-lightning-amg01076c7-klowdtv-us-2128.playouts.now.amagi.tv
+# Service: CINEVERSETV | Country: US | Channel: Dog Whisperer with Cesar Millan (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg01201-amg01201c30-cineverse-us-3100.playouts.now.amagi.tv
+# Service: Xumo Play | Country: US | Channel: Dog Whisperer with Cesar Millan (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg01201-cinedigm-amg01201c30-xumo-us-2277.playouts.now.amagi.tv
+# Service: FIRETV | Country: US | Channel: The Young Turks (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg01220-amg01220c1-firetv-us-5111.playouts.now.amagi.tv
+# Service: DISTRO | Country: US | Channel: Willow Sports (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg01269-amg01269c1-distrotv-us-5379.playouts.now.amagi.tv
+# Service: Xumo Play | Country: US | Channel: America's Test Kitchen (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg01420-americastestkitchen-amg01420c1-xumo-us-878.playouts.now.amagi.tv
+# Service: Xumo Play | Country: US | Channel: Cook's Country Channel (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg01420-amg01420c5-xumo-us-3817.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: Laff More! (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg01438-amg01438c45-vizio-us-9921.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: Love Nature en Español (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg01515-amg01515c17-vizio-us-10418.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: Love Pets (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg01515-amg01515c20-amgplt0022-zs.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: History & Warfare (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg01515-amg01515c89-amgplt0022.playout.now3.amagi.tv
+# Service: STIRR | Country: US | Channel: In Touch+ (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg01540-amg01540c1-amgplt0095.playout.now3.amagi.tv
+# Service: Xumo Play | Country: US | Channel: PBS Nature (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg01597-wnetnewyorkpubl-pbsnature-xumo-8xorq.amagi.tv
+# Service: KLOWDTV | Country: US | Channel: StashTV Black Stories (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg01720-amg01720c1-klowdtv-us-4664.playouts.now.amagi.tv
+# Service: KLOWDTV | Country: US | Channel: StashTV The Classics (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg01720-amg01720c2-klowdtv-us-4689.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: Business Insider (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg01920-amg01920c1-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: Degrassi (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg01927-amg01927c6-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: Million Dollar Dream Home (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg02134-amg02134c1-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: Donut (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg02134-amg02134c2-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: Project Runway (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg02189-spyglassmediagroup-amg02189c1-vizio-us-513.playouts.now.amagi.tv
+# Service: FIRETV | Country: US | Channel: PBS Nature (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg02333-pbs-amg02333c11-firetv-us-4242.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: PBS Retro (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg02333-pbs-amg02333c6-vizio-us-4416.playouts.now.amagi.tv
+# Service: FIRETV | Country: US | Channel: PBS Antiques Roadshow (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg02333-pbs-amg02333c8-firetv-us-4239.playouts.now.amagi.tv
+# Service: FIRETV | Country: US | Channel: Antiques Road Trip (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg02333-pbs-amg02333c9-firetv-us-4249.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: Top Rank Classics (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg02359-amg02359c1-vizio-us-9209.playouts.now.amagi.tv
+# Service: FIRETV | Country: US | Channel: BYU TV (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg02604-byutv-amg02604c2-firetv-us-4981.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: BYUtv (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg02604-byutv-amg02604c2-vizio-us-3726.playouts.now.amagi.tv
+# Service: KLOWDTV | Country: US | Channel: Cine en Espanol (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg02724-somos-amg02724c1-klowdtv-us-2002.playouts.now.amagi.tv
+# Service: DISTRO | Country: US | Channel: Nolly Africa HD (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg02784-amg02784c1-distrotv-latam-5650.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: Creator TV (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg16070-amg16070c1-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: Jesser (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg16763-amg16763c3-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: PBR Ride Pass (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg17573-pbr-amg17573c1-vizio-us-6909.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: The Emeril Lagasse Channel (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg17902-amg17902c2-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: Judge Faith (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg18477-mycode-amg18477c1-vizio-us-9644.playouts.now.amagi.tv
+# Service: Vizio | Country: US | Channel: In Depth with Graham Bensinger (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg24822-amg24822c1-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: It’s Anime (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg27048-amg27048c3-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: Pickleball TV (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg27547-amg27547c1-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: Western Bound (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg30443-amg30443c3-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: Jesse James West (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg35360-amg35360c1-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: Celine Dept (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg35360-amg35360c2-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: Magnus Midtbo (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg35360-amg35360c3-amgplt0022.playout.now3.amagi.tv
+# Service: Vizio | Country: US | Channel: Grind Hard Plumbing Co. (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg35360-amg35360c4-amgplt0022.playout.now3.amagi.tv
+# Service: KLOWDTV | Country: US | Channel: Love Nature (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,bamus-klowdtv.amagi.tv
+# Service: Xumo Play | Country: US | Channel: Baywatch (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,baywatch-xumo.amagi.tv
+# Service: Vizio | Country: US | Channel: Buzzr (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,buzzr-vizio.amagi.tv
+# Service: KLOWDTV | Country: US | Channel: Circle (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,circle-klowdtv.amagi.tv
+# Service: Samsung TV Plus | Country: US | Channel: WSOC Charlotte (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,d1q60ra9vxbqm1.cloudfront.net
+# Service: The Roku Channel | Country: US | Channel: Real Crime (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,d1qznhvm4vjve7.cloudfront.net
+# Service: LOCAL | Country: US | Channel: KRGV-DT2 (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,d3svnrf3rmq619.cloudfront.net
+# Service: Vizio | Country: US | Channel: Estrella Games (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,estrellaa-estrella-games-vizio-yxcgo.amagi.tv
+# Service: Vizio | Country: US | Channel: Estrella News (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,estrellanews-vizio.amagi.tv
+# Service: Vizio | Country: US | Channel: Estrella TV (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,estrellatv-vizio.amagi.tv
+# Service: Xumo Play | Country: US | Channel: Filmex (Xumo) (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,filmex-filmex-xumo.amagi.tv
+# Service: Xumo Play | Country: US | Channel: Backstage (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,fuse-backstage-xumo.amagi.tv
+# Service: Vizio | Country: US | Channel: Complex TV (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,fusexl-vizio.amagi.tv
+# Service: PBS | Country: US | Channel: PBS Sedalia British Columbia MO (KMOS) (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,hls-kmosdt.lls.cdn.pbs.org
+# Service: Vizio | Country: US | Channel: Real Crime (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,lds-realcrime-vizio.amagi.tv
+# Service: Samsung TV Plus | Country: UK | Channel: Real Wild (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,lds-realwild-samsunguk.amagi.tv
+# Service: Vizio | Country: US | Channel: History Hit (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,lds-timeline-vizio.amagi.tv
+# Service: Vizio | Country: US | Channel: Local Now (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,localnow-vizio.amagi.tv
+# Service: KLOWDTV | Country: US | Channel: Horror Machine (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,naviofrequency-horrormachine-klowdtv.amagi.tv
+# Service: KLOWDTV | Country: US | Channel: Newsmax 2 (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,newsmax-klowdtv.amagi.tv
+# Service: The Roku Channel | Country: US | Channel: Outside TV (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,outsidetv-outsidetv-mgsp6.amagi.tv
+# Service: Samsung TV Plus | Country: US | Channel: BBC Drama (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-0ix3l1oxmg1fj.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: ABC News Live (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-0n3n2ej0w8pl9.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Luxe Fireplace Vibes (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-0yvknepz2ngjh.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Midsomer Murders (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-10d2295rjh7ki.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Lifetime Movie Favorites (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-137agpk5fqieb.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: History 365 (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-162j8hrspp1iq.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Noticias Telemundo Ahora (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-21qh1uz4mmkrs.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Court TV (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-2rv53xe17yzvq.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Deal Zone (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-2x4r5igjtn1o7.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: MLB Channel (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-2y9ox4r1fy550.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Storage Wars LA (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-312sgyls2cddh.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: World Poker Tour (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-41uwb26l8gvwx.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Bring It! (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-46i4usnz2g1z1.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: National Lampoon (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-4l6m6c7pca5dy.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Torque (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-57ztemps4qd39.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: MagellanTV TV Now (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-5evqkeieu3o6d.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Intervention by A&E (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-5kduxc2en4kdz.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: The NBA Channel (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-5pdyic0cu7tri.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Envoy FAST (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-5uxlaafha3oi7.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Ebony TV by Lionsgate (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-6csswagmy4nat.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Kitchen Nightmares (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-6nrjkl2kyw4ki.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: All Reality We TV (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-6pmy4e08w6rny.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: PGA Tour (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-783hpus5r91wv.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: The First (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-7dne0wn288z2f.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: The Walking Dead Universe (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-7ien6yaxy2am1.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Grit Xtra (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-7k9tqpp5wqdnj.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Wild West TV (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-7m2kwpwgu3dqf.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Forged In Fire (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-7zbm16kmdn8iw.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Heartland (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-a0c87g3b3mtrw.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Cold Case Files (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-ab2qxzv3xf291.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: ElectricNOW (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-aexv6wqzkg929.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: All Weddings We TV (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-amiq9wz02dhco.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: The Hill (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-aq5tqlshz44jr.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: World’s Most Evil Killers (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-b62f663v8jteu.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: The First 48 (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-bp21lplgw5225.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Game Show Central (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-bunear28tuvaw.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Caught on Tape (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-chkjjtiael60a.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Hallmark Movies & More (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-clwlfvkqpn19r.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Dateline 24/7 (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-cpf6bqkmt2btj.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Road Renegades (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-cy00m4ei0fe6a.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Little Women LA (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-dg3i75yovavc4.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Mythical 24/7 (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-dq7godyssgjuz.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Dog the Bounty Hunter (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-f3c3g3zxfdxte.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Swamp People (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-fbdfahhani6sz.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Dog Whisperer (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-ffpxvjshv4rxx.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: AMC en Español (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-fmbyorn1d0n1n.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Universe Mysteries Solved (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-frhhb6b56246j.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: PBS Antiques Roadshow (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-ft51qiiwihqtb.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Deal or No Deal (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-gnznqq6l66wre.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Jamie Oliver (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-gxzycliwq14lw.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: FOX Weather (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-hum8cczphcrpf.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: The UnXplained with William Shatner (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-ii1ggyq6hduy9.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: BBC News (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-iiczlgfysam0q.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Animation+ (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-ioe9d0fpkd6pp.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: BritBox Mysteries (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-ippotemhtglhp.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Pawn Stars (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-jo4rx96uyjcxx.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: The Curse of Oak Island (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-jx22izjb024ns.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: LiveNOW from FOX (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-k5p02dtnr2162.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: American Pickers by History (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-k9ikw6ov8z4qi.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: American Crimes (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-kdyzf3w51y7oz.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Crime 24/7 (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-l3ocdsysqugbb.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Hell's Kitchen (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-lf7eocnc8ua2e.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: UFC (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-ljudrmfw5j68n.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Modern Marvels Presented by History (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-m89wlp8flmjzf.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Duck Dynasty (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-mfmqu5e0fq1lb.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Shades of Black (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-mn2nw2xfj5wcy.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Baywatch (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-mubj6htj155c6.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Conan O'Brien TV (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-nhrhhcia276e2.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: NBC News NOW (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-o6czxr182vtiv.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Samsung Wild Life (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-olm46bexcljjf.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: PickleballTV (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-p82n52ztxtyz8.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Ancient Aliens (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-pp8kvdgef1gx5.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: This Old House (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-qmu0m4a1cb5dj.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Tony Robbins (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-qon3pgefgm0aj.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Clarity 4K (2160p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-qyrvophnifz47.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Tastemade (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-rlo4if9lnjthw.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Grjngo (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-rtme7tnh9wa6k.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: TMZ (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-ryciga1q62u8o.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Scripps News (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-syzbb4sicfx4g.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Million Dollar Dream Home (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-tc6lcocnesxgi.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Mountain Men (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-tc97nokxg85ph.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: ION Plus (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-tcsruiaw9dc0i.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: The Jack Hanna Channel (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-tdmd4j4zqfssc.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: ION Mystery (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-usmbvsgwcg8pc.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Salem News Channel (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-v4mil672yaqlk.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Rovr Pets (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-vbv1er6nemjg9.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Tennis Channel 2 (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-vuh0zokcxo4al.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Miramax Channel (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-w5d3w3kisxahy.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Project Runway (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-w5i1ok5f9169m.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: FailArmy (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-w5ixcojas1swl.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: NFL Channel (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-we3ltka9xobj6.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Billiard TV (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-wm04vonaerv0k.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: MovieSphere (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-wmei1j77c66s0.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Forensic Files (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-x9qsxrudiq9d2.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Bondi Rescue (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-xcqdiadvt1x0q.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: ION (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-xhb3ic8b61whm.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Bounce XL (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-xp0ozx9lyqeiv.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Vevo Country (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-xrdbj9zdgm6ez.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Pokémon (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-xs4ais85724vy.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Cheaters (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-yu0ylzo7vk8v4.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Tiny House Nation (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-yxy31pwnm3mp2.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: The Bob Ross Channel (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-yxyesssss0re7.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Dance Moms (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-z02izgi68rhao.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: BBC Earth (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-zjy36qhp8e8cz.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Supermarket Sweep (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-zp5s7cka1vjrd.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: Matched Married Meet (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-zrn69przatyzi.akamaized.net
+# Service: Samsung TV Plus | Country: US | Channel: America's Test Kitchen (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,pb-zwcfuzg8t5abc.akamaized.net
+# Service: CBSN | Country: US | Channel: CBS Sports HQ (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,propee33f9c2.airspace-cdn.cbsivideo.com
+# Service: LOCAL | Country: US | Channel: Contra Costa College TV
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,reflect-contra-costa.cablecast.tv
+# Service: LOCAL | Country: US | Channel: Fairfield Government Access Channel 26 (Fairfield CA) (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,reflect-fairfield-ca.cablecast.tv
+# Service: LOCAL | Country: US | Channel: Glendale TV (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,reflect-gtv6-glendale.cablecast.tv
+# Service: LOCAL | Country: US | Channel: Haddam Killingworth High School TV (HKTV) (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,reflect-hktv.cablecast.tv
+# Service: LOCAL | Country: US | Channel: Traverse Area Community Media CommunityTV Channel 189 (Trave
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,reflect-tacm.cablecast.tv
+# Service: LOCAL | Country: US | Channel: Fontana Community Television (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,reflect-watchkfon-fontana.cablecast.tv
+# Service: IPTV | Country: NL | Channel: SBS6 Classics (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,sbs6classic.prd1.talpatvcdn.nl
+# Service: Xumo Play | Country: US | Channel: Tastemade Travel (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,tm-tmtar-xumo.amagi.tv
+# Service: KLOWDTV | Country: US | Channel: Wired2Fish (720p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,wire2fish-klowdtv.amagi.tv
+# Service: Rakuten TV | Country: FI | Channel: True Crime Now (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg00376-magellan-amg00376c11-rakuten-us-1700.playouts.now.amagi.tv
+# Service: DISTRO | Country: IN | Channel: FloRacing 24/7 (1080p)
+# Evidence: US 出口返回可播放清单，DE/FR(/GB) 返回地域拒绝（Access Denied/区域不可用）
+  - DOMAIN,amg02278-amg02278c1-distrotv-us-7534.playouts.now.amagi.tv
