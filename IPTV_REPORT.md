@@ -21,6 +21,8 @@
 | 三库去重后规则域名总数 | 371 |
 | 未验证域名数量（CSV） | 666 |
 
+注：`IPTV_ALL_DOMAINS.csv` 按主机名去重聚合频道/服务商，以满足上传大小限制；每行仍保留全部 14 个必需字段。
+
 ## 2. 数据来源与调查方法
 
 ### 2.1 GitHub 开源项目
@@ -83,7 +85,7 @@
 | `IPTV_US.yaml` | 必须美国 IP 的规则（含逐条注释） |
 | `IPTV_EU.yaml` | 必须欧洲大陆 IP 的规则（不含英国） |
 | `IPTV_UK.yaml` | 必须英国 IP 的规则 |
-| `IPTV_ALL_DOMAINS.csv` | 全部采集域名数据库 |
+| `IPTV_ALL_DOMAINS.csv` | 全部采集域名数据库（按唯一域名去重，6,450 行；本地另存 19,029 行完整明细 IPTV_ALL_DOMAINS_FULL.csv） |
 | `IPTV_UNVERIFIED.csv` | 未验证域名及原因 |
 | `IPTV_REPORT.md` | 本报告 |
 
