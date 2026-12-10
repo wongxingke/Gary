@@ -1,21 +1,29 @@
+# IPTV_EU.yaml - 必须通过欧洲大陆 IP 访问的 IPTV 网络资源
+# 生成时间: 2026-12-10
+# 验证方法: 多地区出口 HTTP/HTTPS 实测（US 直连 / GB / DE / NL / FR） + iptv-org/iptv Geo-blocked 标记 + 官方地域声明
+# 规则类型: DOMAIN (精确主机名)，避免共享 CDN 过度匹配
 payload:
-  - DOMAIN,s.ok54.de
+# Service: IPTV | Country: RU | Channel: Tsargrad TV (1080p)
+# Evidence: EU 出口返回可播放清单；US/GB 返回地域拒绝；本轮 US/GB/DE 实测 + 上轮 FR 实测
+  - DOMAIN,bl.rutube.ru
+# Service: IPTV | Country: PL | Channel: Polsat News (1080p)
+# Evidence: EU 出口返回可播放清单；US/GB 返回地域拒绝；本轮 US/GB/DE 实测 + 上轮 FR 实测
   - DOMAIN,cdn-s-lb2.pluscdn.pl
+# Service: IPTV | Country: PL | Channel: Polsat (1080p)
+# Evidence: DE/FR 出口返回可播放清单，US/GB 返回地域拒绝；本轮复测结论一致（本轮 US/GB/DE 实测 + 上轮 FR 实测）；本轮复测结论一致（本轮 US/GB/DE 实测 + 上轮 FR 实测）
   - DOMAIN,cdn-s-playnow-live.pluscdn.pl
-  - DOMAIN,artesimulcast.akamaized.net
+# Service: IPTV | Country: CA | Channel: Knowledge Network (720p)
+# Evidence: EU 出口返回可播放清单；US/GB 返回地域拒绝；本轮 US/GB/DE 实测 + 上轮 FR 实测
+  - DOMAIN,d1wal6k3d7ssin.cloudfront.net
+# Service: IPTV | Country: RU | Channel: Шансон ТВ (512p)
+# Evidence: EU 出口返回可播放清单；US/GB 返回地域拒绝；本轮 US/GB/DE 实测 + 上轮 FR 实测
+  - DOMAIN,hls.shansontv.cdnvideo.ru
+# Service: IPTV | Country: PL | Channel: Polsat News Polityka (1080p)
+# Evidence: EU 出口返回可播放清单；US/GB 返回地域拒绝；本轮 US/GB/DE 实测 + 上轮 FR 实测
   - DOMAIN,lb2-e3-20.pluscdn.pl
+# Service: IPTV | Country: PL | Channel: Mango (1080p)
+# Evidence: EU 出口返回可播放清单；US/GB 返回地域拒绝；本轮 US/GB/DE 实测 + 上轮 FR 实测
   - DOMAIN,lb2.pluscdn.pl
-  - DOMAIN,mdrtvsahls.akamaized.net
-  - DOMAIN,mdrtvsnhls.akamaized.net
-  - DOMAIN,mdrtvthhls.akamaized.net
-  - DOMAIN,rbb-hls-berlin.akamaized.net
-  - DOMAIN,rbb-hls-brandenburg.akamaized.net
-  - DOMAIN,rbhlslive.akamaized.net
-  - DOMAIN,srde.akamaized.net
-  - DOMAIN,swrbwd-hls.akamaized.net
-  - DOMAIN,swrrpd-hls.akamaized.net
-  - DOMAIN,zdf-hls-15.akamaized.net
-  - DOMAIN,zdf-hls-16.akamaized.net
-  - DOMAIN,zdf-hls-17.akamaized.net
-  - DOMAIN,zdf-hls-18.akamaized.net
-  - DOMAIN,zdf-hls-19.akamaized.net
+# Service: IPTV | Country: GR | Channel: ANT1 (1080p)
+# Evidence: EU 出口返回可播放清单；US/GB 返回地域拒绝；本轮 US/GB/DE 实测 + 上轮 FR 实测
+  - DOMAIN,mcdn.antennaplus.gr
